@@ -23,6 +23,6 @@ public class Lazy extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-        new Handler(Looper.getMainLooper()).postDelayed(()->{startActivity(new Intent(this,));})
+        new Handler(Looper.getMainLooper()).postDelayed(()->{startActivity(new Intent(this,LoginActivity.class));finish();},2000);
     }
 }
