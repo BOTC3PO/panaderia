@@ -2,4 +2,6 @@
     <string name="app_name">panaderia</string>
     <string name="title_activity_lazy">Lazy</string>
     <string name="icono">TODO</string>
+    <string name="login">Ingresar</string>
+    <string name="registro">Registrarse</string>
 </resources>
