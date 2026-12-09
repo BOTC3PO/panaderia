@@ -1,7 +1,15 @@
+import java.util.Properties
+
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+
 }
+
+val props = Properties()
+val archivo = rootProject.file("local.properties")
+if (archivo.exists()) props.load(archivo.inputStream())
 
 android {
     namespace = "com.net.quaso"
