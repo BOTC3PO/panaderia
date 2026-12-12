@@ -19,8 +19,21 @@
         android:textColor="@color/marron_oscuro"
         android:textSize="@dimen/texto_titulo"
         android:textStyle="bold"
+        android:layout_marginBottom="24dp"
         tools:layout_editor_absoluteX="128dp"
         tools:layout_editor_absoluteY="35dp" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/blanco_fila"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
 
     <EditText
         android:id="@+id/editTextTextEmailAddress"
@@ -66,7 +79,8 @@
         android:layout_marginTop="@dimen/margen_chico"
         android:text="@string/registro"
         style="@style/Widget.Material3.Button.OutlinedButton" />
-
+    </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
 
 </LinearLayout>
 

@@ -20,9 +20,10 @@ import okhttp3.RequestBody;
 import okhttp3.Response;
 
 public class Superbase {
-    private static final String URL = " ";
-    private static final String KEY = " ";
+    private static final String URL = BuildConfig.SUPABASE_URL;
+    private static final String KEY = BuildConfig.SUPABASE_KEY;
 
+    public static String rol = "";
     private static final Handler ui = new Handler(Looper.getMainLooper());
 
     private static final MediaType JSON = MediaType.get("application/json");
@@ -96,8 +97,8 @@ public class Superbase {
             public void onResponse(@NonNull Call call, @NonNull Response resp) throws IOException {
                 String texto = resp.body().string();
                 try{
-                    String rol = new JSONArray(texto).getJSONObject(0).getString("rol");
-                    ui.post(()->r.ok(String.valueOf(rol)));
+                    Superbase.rol = new JSONArray(texto).getJSONObject(0).getString("rol");
+                    ui.post(() -> r.ok(Superbase.rol));
                 } catch (JSONException e) {
                     fallo(r,"No se pudo leer el rol");
                 }
