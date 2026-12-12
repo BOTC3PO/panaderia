@@ -7,4 +7,10 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="marron_oscuro">#3E2723</color>
+    <color name="marron_medio">#6D4C41</color>
+    <color name="dorado">#B5651D</color>
+    <color name="crema">#FFF8F0</color>
+    <color name="blanco_fila">#FFFFFF</color>
+    <color name="gris_texto">#757575</color>
 </resources>

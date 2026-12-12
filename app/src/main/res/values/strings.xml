@@ -4,4 +4,29 @@
     <string name="icono">TODO</string>
     <string name="login">Ingresar</string>
     <string name="registro">Registrarse</string>
+    <string name="iniciar_sesi_n">Iniciar Sesión</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_confirmar">Confirmar contraseña</string>
+
+    <string name="titulo_productos">Nuestros productos</string>
+    <string name="agregar">Agregar</string>
+    <string name="ver_carrito">Ver carrito</string>
+    <string name="mis_pedidos">Mis pedidos</string>
+    <string name="nuevo_producto">Nuevo producto</string>
+    <string name="titulo_carrito">Tu carrito</string>
+    <string name="carrito_vacio">El carrito está vacío</string>
+    <string name="retiro">Horario de retiro</string>
+    <string name="confirmar_pedido">Confirmar pedido</string>
+    <string name="total">Total: $%1$d</string>
+    <string name="pedido_enviado">Pedido enviado</string>
+    <string name="menos">−</string>
+    <string name="mas">+</string>
+    <string-array name="horarios_retiro">
+        <item>Hoy 17:00</item>
+        <item>Hoy 18:00</item>
+        <item>Hoy 19:00</item>
+        <item>Mañana 09:00</item>
+        <item>Mañana 12:00</item>
+    </string-array>
 </resources>
