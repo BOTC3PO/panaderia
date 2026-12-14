@@ -29,4 +29,56 @@
         <item>Mañana 09:00</item>
         <item>Mañana 12:00</item>
     </string-array>
+
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="volver">Volver</string>
+    <string name="completar_datos">Completá email y contraseña</string>
+    <string name="pass_corta">Email y contraseña de al menos 6 caracteres</string>
+    <string name="pass_no_coinciden">Las contraseñas no coinciden</string>
+
+    <string name="sin_pedidos">Todavía no hiciste pedidos</string>
+    <string name="pedido_numero">Pedido #%1$d</string>
+    <string name="retiro_fmt">Retiro: %1$s</string>
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_preparacion">En preparación</string>
+    <string name="estado_listo">Listo</string>
+    <string name="estado_entregado">Entregado</string>
+    <string name="estado_cancelado">Cancelado</string>
+    <string name="pasar_a">Pasar a: %1$s</string>
+
+    <string name="titulo_panel">Pedidos recibidos</string>
+    <string name="sin_pedidos_panel">Todavía no hay pedidos</string>
+    <string name="gestionar_productos">Gestionar productos</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="estado_actualizado">Estado actualizado</string>
+
+    <string name="editar">Editar</string>
+    <string name="editar_producto">Editar producto</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="quitar">Quitar</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="hint_precio">Precio</string>
+    <string name="hint_stock">Stock</string>
+    <string name="hint_imagen">Imagen (nombre del archivo)</string>
+    <string name="producto_guardado">Producto guardado</string>
+    <string name="revisar_datos">Revisá nombre, precio y stock</string>
+
+    <string name="pedido_mostrador">Pedido de mostrador</string>
+    <string name="hint_cliente">Nombre del cliente</string>
+    <string name="mostrador">Mostrador</string>
+    <string name="falta_cliente">Escribí el nombre del cliente</string>
+
+    <string name="grabar_tarjeta">Grabar tarjeta</string>
+    <string name="hint_numero_pedido">Número de pedido</string>
+    <string name="nfc_acerca">Escribí el número y acercá la tarjeta al celular</string>
+    <string name="nfc_no_disponible">Este celular no tiene NFC</string>
+    <string name="nfc_apagado">Activá el NFC en los ajustes del celular</string>
+    <string name="nfc_falta_numero">Escribí un número de pedido válido (1 a 9999)</string>
+    <string name="nfc_no_compatible">Este celular no puede escribir esta tarjeta</string>
+    <string name="nfc_sin_acceso">No se pudo acceder a la tarjeta</string>
+    <string name="nfc_grabado">Tarjeta grabada: pedido %1$d</string>
+    <string name="nfc_error">Error al grabar, volvé a acercar la tarjeta</string>
 </resources>

@@ -15,11 +15,11 @@
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
         android:text="@string/iniciar_sesi_n"
         android:textColor="@color/marron_oscuro"
         android:textSize="@dimen/texto_titulo"
         android:textStyle="bold"
-        android:layout_marginBottom="24dp"
         tools:layout_editor_absoluteX="128dp"
         tools:layout_editor_absoluteY="35dp" />
 
@@ -35,17 +35,17 @@
             android:orientation="vertical"
             android:padding="24dp">
 
-    <EditText
-        android:id="@+id/editTextTextEmailAddress"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="@string/hint_email"
-        android:inputType="textEmailAddress"
-        android:minHeight="48dp"
-        tools:layout_editor_absoluteX="16dp"
-        tools:layout_editor_absoluteY="169dp" />
+            <EditText
+                android:id="@+id/editTextTextEmailAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_email"
+                android:inputType="textEmailAddress"
+                android:minHeight="48dp"
+                tools:layout_editor_absoluteX="16dp"
+                tools:layout_editor_absoluteY="169dp" />
 
-    <EditText
+            <EditText
         android:id="@+id/editTextTextPassword"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -55,17 +55,17 @@
         tools:layout_editor_absoluteX="32dp"
         tools:layout_editor_absoluteY="270dp" />
 
-    <EditText
-        android:id="@+id/editTextTextPassword2"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/margen_chico"
-        android:hint="@string/hint_confirmar"
-        android:inputType="textPassword"
-        android:minHeight="48dp"
-        android:visibility="gone" />
+            <EditText
+                android:id="@+id/editTextTextPassword2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_chico"
+                android:hint="@string/hint_confirmar"
+                android:inputType="textPassword"
+                android:minHeight="48dp"
+                android:visibility="gone" />
 
-    <Button
+            <Button
         android:id="@+id/button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

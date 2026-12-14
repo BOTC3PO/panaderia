@@ -110,4 +110,47 @@ public class Superbase {
         ui.post(()->r.error(mensaje));
     }
 
+
+    public interface Resultado {
+        void ok(String json);
+        void error(String mensaje);
+    }
+
+    public static void pedir(String metodo, String ruta, String cuerpo, Resultado r) {
+        RequestBody body = (cuerpo == null) ? null : RequestBody.create(cuerpo, JSON);
+        Request pedido = new Request.Builder()
+                .url(URL + ruta)
+                .addHeader("apikey", KEY)
+                .addHeader("Authorization", "Bearer " + token)
+                .addHeader("Prefer", "return=representation")
+                .method(metodo, body)
+                .build();
+        cliente.newCall(pedido).enqueue(new Callback() {
+            @Override
+            public void onFailure(@NonNull Call call, @NonNull IOException e) {
+                ui.post(() -> r.error("Sin conexión"));
+            }
+
+            @Override
+            public void onResponse(@NonNull Call call, @NonNull Response resp) throws IOException {
+                String texto = resp.body().string();
+                if (resp.isSuccessful()) {
+                    ui.post(() -> r.ok(texto));
+                } else {
+                    String msg = "Error";
+                    try {
+                        msg = new JSONObject(texto).optString("message", "Error");
+                    } catch (JSONException e) { }
+                    String m = msg;
+                    ui.post(() -> r.error(m));
+                }
+            }
+        });
+    }
+
+
+    public static void cerrarSesion() {
+        token = "";
+        rol = "";
+    }
 }

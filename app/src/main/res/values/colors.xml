@@ -13,4 +13,9 @@
     <color name="crema">#FFF8F0</color>
     <color name="blanco_fila">#FFFFFF</color>
     <color name="gris_texto">#757575</color>
+    <color name="estado_pendiente">#757575</color>
+    <color name="estado_preparacion">#F57C00</color>
+    <color name="estado_listo">#388E3C</color>
+    <color name="estado_entregado">#1976D2</color>
+    <color name="estado_cancelado">#D32F2F</color>
 </resources>
