@@ -23,7 +23,6 @@
         <activity
             android:name=".Lazy"
             android:exported="true"
-            android:label="@string/title_activity_lazy"
             android:theme="@style/Theme.Panaderia"
             android:windowSoftInputMode="adjustResize"
             android:screenOrientation="portrait">
